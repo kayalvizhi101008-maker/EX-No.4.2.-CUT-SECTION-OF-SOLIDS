@@ -43,7 +43,7 @@ To create the solid model from given drawing and section the solid model
 
 ## OUTPUT:
 
-<img width="982" height="702" alt="WhatsApp Image 2026-11-24 at 2 52 10 PM (1)" src="https://github.com/user-attachments/assets/1ffc9449-1bec-4576-a473-744745079188" />
+<img width="1042" height="742" alt="WhatsApp Image 2026-12-19 at 9 45 28 PM" src="https://github.com/user-attachments/assets/d9c11459-c19d-4e0d-8324-0bc5fd23aa48" />
 
 ## RESULT:
 Thus, the cut section for solid model is created.
